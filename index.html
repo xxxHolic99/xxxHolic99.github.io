@@ -3,77 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tianyu Nan</title>
+  <title>Tianyu Nan | Personal Dashboard</title>
 
-  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Your custom styles -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- HERO -->
-  <section id="hero" class="py-5 text-center">
-    <h1>Tianyu Nan</h1>
-    <p class="lead">Student of Computer Science (BEng Hons) · University of Edinburgh</p>
-    <a href="#contact" class="btn btn-primary mt-2">Get in touch</a>
-  </section>
+  <div class="page-shell">
+    <aside class="sidebar" aria-label="Site navigation">
+      <a class="site-name" href="./">Tianyu Nan</a>
 
-  <!-- ABOUT -->
-  <section id="about" class="py-5 container">
-    <h2>About me</h2>
-    <p>
-        Strong foundation in computer science with a clear logical mindset and excellent learning ability.
-        Highly detail-oriented, responsible, and committed to quality. Self-motivated, diligent, and
-        capable of working under pressure.
-    </p>
-  </section>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="./" aria-current="page">Home</a>
+        <a href="education/">Education</a>
+        <a href="experience/">Working Experience</a>
+        <a href="projects/">Projects - List</a>
+        <a href="skills/">Skills</a>
+        <a href="about/">About</a>
+        <a href="contact/">Contact</a>
+      </nav>
 
-  <!-- Work Experience -->
-  <section id="experience" class="py-5 container">
-    <h2>Work Experience</h2>
-
-    <div class="mb-4">
-        <h5>Research Assistant Intern — Beijing Dao-Fund Asset Management Co., Ltd.</h5>
-        <p class="mb-1"><em>August 2025 - September 2025 · China</em></p>
-        <p>
-         Assisted in using Python to clean and standardise historical high-frequency financial data,
-         handle missing values and outliers, and provide high-quality data support for back-testing systems.
-        </p>
-    </div>
-  </section>
-
-    <!-- SKILLS -->
-  <section id="skills" class="py-5 container">
-    <h2>Skills</h2>
-    <p><strong>Programming:</strong> Python, Java, Haskell</p>
-    <p><strong>Office Tools:</strong> Microsoft Word, Excel, PowerPoint</p>
-  </section>
-
-    <!-- EDUCATION -->
-  <section id="education" class="py-5 container">
-    <h2>Education</h2>
-
-    <div class="mb-4">
-      <h5>The University of Edinburgh</h5>
-      <p class="text-muted mb-1">September 2024 – Present · BEng Hons Computer Science</p>
-      <p>
-        Core courses: Introduction to Computation (A1), Object-Oriented Programming (A1),
-        Introduction to Linear Algebra (A1), Calculus and its Application (A2),
-        Discrete Mathematics and Probability (A2).
+      <p class="local-time" aria-label="Current local time in Edinburgh">
+        <span>Edinburgh</span>
+        <time id="localTime" datetime="">--:--</time>
       </p>
-    </div>
-  </section>
+    </aside>
 
-  <!-- CONTACT -->
-  <section id="contact" class="py-5 container">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:nantianyu27@outlook.com">nantianyu27@outlook.com</a></p>
-    <p>GitHub: <a href="https://github.com/sky-rain09" target="_blank">github.com/sky-rain09</a></p>
-  </section>
+    <main id="main" class="content">
+      <section id="home" class="hero-section">
+        <span id="hero" class="anchor-alias" aria-hidden="true"></span>
+        <img class="portrait" src="assets/profile.jpg" alt="Profile picture for Tianyu Nan">
 
+        <div class="hero-copy">
+          <h1>I’m Tim and I build thoughtful digital products through code, design, and research.</h1>
+          <div class="hero-actions">
+            <a class="primary-button" href="contact/">Get in touch</a>
+            <button class="email-pill" type="button" data-copy="nantianyu27@outlook.com" aria-label="Copy email address nantianyu27@outlook.com">
+              <svg class="copy-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+                <path d="M8 7V5.5A2.5 2.5 0 0 1 10.5 3h6A2.5 2.5 0 0 1 19 5.5v8A2.5 2.5 0 0 1 16.5 16H15v2.5A2.5 2.5 0 0 1 12.5 21h-6A2.5 2.5 0 0 1 4 18.5v-8A2.5 2.5 0 0 1 6.5 8H8Zm2 1h2.5A2.5 2.5 0 0 1 15 10.5V14h1.5a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0-.5.5V8Zm-3.5 2a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h6a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5h-6Z"/>
+              </svg>
+              <span>nantianyu27@outlook.com</span>
+            </button>
+          </div>
+        </div>
+      </section>
 
-  <!-- Bootstrap JS -->
+      <section class="dashboard-section" aria-labelledby="socials-title">
+        <h2 id="socials-title">Socials</h2>
+        <div class="social-row">
+          <a href="./" aria-label="Website">
+            <svg class="social-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path d="M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18Zm0-2c.62 0 1.36-.82 1.9-2.25.2-.54.37-1.13.5-1.75h-4.8c.13.62.3 1.21.5 1.75C10.64 18.18 11.38 19 12 19Zm-2.72-6h5.44A17.6 17.6 0 0 0 14.8 12c0-.34-.03-.68-.08-1H9.28a17.6 17.6 0 0 0-.08 1c0 .34.03.68.08 1Zm.32-4h4.8a10.8 10.8 0 0 0-.5-1.75C13.36 5.82 12.62 5 12 5s-1.36.82-1.9 2.25c-.2.54-.37 1.13-.5 1.75Zm6.85 2c.03.33.05.66.05 1s-.02.67-.05 1h2.48a7.2 7.2 0 0 0 0-2h-2.48Zm1.73-2a7.03 7.03 0 0 0-2.6-2.9c.31.78.56 1.76.73 2.9h1.87ZM7.69 9c.17-1.14.42-2.12.73-2.9A7.03 7.03 0 0 0 5.82 9h1.87Zm-2.62 2a7.2 7.2 0 0 0 0 2h2.48A13.53 13.53 0 0 1 7.5 12c0-.34.02-.67.05-1H5.07Zm.75 4a7.03 7.03 0 0 0 2.6 2.9 13.2 13.2 0 0 1-.73-2.9H5.82Zm10.49 0a13.2 13.2 0 0 1-.73 2.9 7.03 7.03 0 0 0 2.6-2.9h-1.87Z"/>
+            </svg>
+          </a>
+          <a href="contact/" aria-label="LinkedIn">
+            <svg class="social-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path d="M6.94 8.98H3.82V20h3.12V8.98ZM5.38 7.48a1.82 1.82 0 1 0 0-3.64 1.82 1.82 0 0 0 0 3.64ZM20.2 20v-6.1c0-3-1.6-4.4-3.75-4.4-1.73 0-2.5.95-2.93 1.62V8.98h-3V20h3.13v-5.45c0-1.44.27-2.83 2.05-2.83 1.76 0 1.78 1.64 1.78 2.92V20h2.72Z"/>
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <section id="projects" class="dashboard-section" aria-labelledby="links-title">
+        <h2 id="links-title">Links</h2>
+        <div class="link-list">
+          <a class="media-link" href="experience/">
+            <span class="media-thumb thumb-data" aria-hidden="true">PY</span>
+            <span>
+              <strong>High-frequency financial data cleaning</strong>
+              <small>Python · data standardisation · back-testing support</small>
+            </span>
+          </a>
+          <a class="media-link" href="education/">
+            <span class="media-thumb thumb-study" aria-hidden="true">CS</span>
+            <span>
+              <strong>Computer science coursework</strong>
+              <small>OOP · computation · mathematics · probability</small>
+            </span>
+          </a>
+          <a class="media-link" href="https://github.com/sky-rain09" target="_blank" rel="noopener noreferrer">
+            <span class="media-thumb thumb-github" aria-hidden="true">GH</span>
+            <span>
+              <strong>GitHub profile</strong>
+              <small>Projects and code experiments</small>
+            </span>
+          </a>
+          <a class="media-link" href="skills/">
+            <span class="media-thumb thumb-profile" aria-hidden="true">TN</span>
+            <span>
+              <strong>Skills and toolkit</strong>
+              <small>Programming, tools, and technical strengths</small>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>© 2026 Tianyu Nan · Built with GitHub Pages</p>
+      </footer>
+    </main>
+  </div>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
